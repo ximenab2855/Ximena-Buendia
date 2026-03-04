@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ximena Buendía — Diseñadora digital especializada en UX/UI, branding, diseño web y productos digitales. Portafolio creativo y profesional.">
+    <meta name="keywords" content="diseño digital, UX/UI, branding, diseño web, portafolio, Ximena Buendía">
+    <meta name="author" content="Ximena Buendía">
+    <meta property="og:title" content="Ximena Buendía — Diseñadora Digital">
+    <meta property="og:description" content="Portafolio de diseño digital: UX/UI, branding, motion y web.">
+    <meta property="og:type" content="website">
+    <title>Ximena Buendía — Diseñadora Digital</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ═══════════════ CURSOR GLOW ═══════════════ -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav class="navbar" id="navbar">
+        <a href="#hero" class="nav-logo">
+            <span class="logo-x">X</span><span class="logo-dot">.</span><span class="logo-text">buendía</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="#about" class="nav-link" data-section="about">Sobre mí</a>
+            <a href="#portfolio" class="nav-link" data-section="portfolio">Portafolio</a>
+            <a href="#services" class="nav-link" data-section="services">Servicios</a>
+            <a href="#testimonials" class="nav-link" data-section="testimonials">Testimonios</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contacto</a>
+        </div>
+        <a href="#contact" class="nav-cta">Hablemos</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ═══════════════ MOBILE MENU ═══════════════ -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#about" class="mobile-link">Sobre mí</a>
+            <a href="#portfolio" class="mobile-link">Portafolio</a>
+            <a href="#services" class="mobile-link">Servicios</a>
+            <a href="#testimonials" class="mobile-link">Testimonios</a>
+            <a href="#contact" class="mobile-link">Contacto</a>
+        </div>
+    </div>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-orb hero-orb--1"></div>
+        <div class="hero-orb hero-orb--2"></div>
+        <div class="hero-orb hero-orb--3"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-dot"></span> Disponible para proyectos
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line reveal-up" style="--delay: 0.1s">Diseño digital</span>
+                <span class="hero-line hero-line--accent reveal-up" style="--delay: 0.25s">con propósito</span>
+                <span class="hero-line reveal-up" style="--delay: 0.4s">& personalidad<span class="hero-dot">.</span></span>
+            </h1>
+            <p class="hero-tagline reveal-up" style="--delay: 0.55s">
+                Soy <strong>Ximena Buendía</strong> — creo experiencias digitales que conectan marcas con personas a través del diseño estratégico y la creatividad visual.
+            </p>
+            <div class="hero-actions reveal-up" style="--delay: 0.7s">
+                <a href="#portfolio" class="btn btn--primary" id="heroCta">
+                    <span>Ver proyectos</span>
+                    <i class="ph ph-arrow-down"></i>
+                </a>
+                <a href="#about" class="btn btn--ghost">
+                    <span>Conóceme</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator reveal-up" style="--delay: 1s">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="label-line"></span>
+                <span>01 — Sobre mí</span>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual reveal-up">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-placeholder">
+                            <div class="placeholder-initials">XB</div>
+                            <div class="placeholder-ring"></div>
+                        </div>
+                        <div class="about-image-frame"></div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item reveal-up" style="--delay: 0.1s">
+                            <span class="stat-number" data-target="8">0</span>
+                            <span class="stat-label">Semestres de<br>experiencia</span>
+                        </div>
+                        <div class="stat-item reveal-up" style="--delay: 0.2s">
+                            <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Proyectos<br>completados</span>
+                        </div>
+                        <div class="stat-item reveal-up" style="--delay: 0.3s">
+                            <span class="stat-number" data-target="4">0</span>
+                            <span class="stat-label">Áreas de<br>especialidad</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h2 class="about-title reveal-up">
+                        Donde la <em>creatividad</em> se encuentra con la <em>estrategia</em>
+                    </h2>
+                    <div class="about-text reveal-up">
+                        <p>
+                            Estudiante de Diseño Digital en octavo semestre con pasión por crear productos digitales que no solo se ven bien, sino que resuelven problemas reales. Mi enfoque combina la investigación de usuario con una ejecución visual impecable.
+                        </p>
+                        <p>
+                            Más allá del diseño digital, me apasiona el dibujo, la pintura, la fotografía y la grabación y edición de video. Los animales y la tecnología son mis otras grandes pasiones — creo que la observación de la naturaleza alimenta mi creatividad, y la tecnología me da las herramientas para materializarla.
+                        </p>
+                    </div>
+
+                    <div class="about-skills reveal-up">
+                        <h3 class="skills-title">Herramientas & habilidades</h3>
+                        <div class="skills-grid">
+                            <div class="skill-tag"><i class="ph ph-figma-logo"></i> Figma</div>
+                            <div class="skill-tag"><i class="ph ph-pen-nib"></i> Illustrator</div>
+                            <div class="skill-tag"><i class="ph ph-image"></i> Photoshop</div>
+                            <div class="skill-tag"><i class="ph ph-film-strip"></i> After Effects</div>
+                            <div class="skill-tag"><i class="ph ph-video"></i> Premiere Pro</div>
+                            <div class="skill-tag"><i class="ph ph-code"></i> HTML / CSS</div>
+                            <div class="skill-tag"><i class="ph ph-paint-brush"></i> Procreate</div>
+                            <div class="skill-tag"><i class="ph ph-camera"></i> Fotografía</div>
+                            <div class="skill-tag"><i class="ph ph-palette"></i> Ilustración</div>
+                            <div class="skill-tag"><i class="ph ph-devices"></i> Diseño responsivo</div>
+                            <div class="skill-tag"><i class="ph ph-path"></i> Motion Design</div>
+                            <div class="skill-tag"><i class="ph ph-git-branch"></i> Prototipado</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ PORTFOLIO ═══════════════ -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="label-line"></span>
+                <span>02 — Portafolio</span>
+            </div>
+            <div class="portfolio-header">
+                <h2 class="section-title reveal-up">Proyectos <em>seleccionados</em></h2>
+                <div class="portfolio-filters reveal-up">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="uxui">UX/UI</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="motion">Motion</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                </div>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Project 1 -->
+                <article class="project-card reveal-up" data-category="uxui" style="--delay: 0.1s">
+                    <div class="card-thumbnail" style="--gradient: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)">
+                        <div class="card-mockup">
+                            <div class="mockup-phone">
+                                <div class="mockup-screen">
+                                    <div class="mockup-header" style="background: #7C3AED;"></div>
+                                    <div class="mockup-card-row">
+                                        <div class="mockup-mini-card"></div>
+                                        <div class="mockup-mini-card"></div>
+                                    </div>
+                                    <div class="mockup-list">
+                                        <div class="mockup-list-item"></div>
+                                        <div class="mockup-list-item"></div>
+                                        <div class="mockup-list-item"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-overlay">
+                            <a href="#case-study" class="card-cta">
+                                <span>Ver caso de estudio</span>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">UX/UI Design</span>
+                        <h3 class="card-title">NovaPay — App Fintech</h3>
+                        <p class="card-desc">Aplicación de banca digital con enfoque en simplicidad y accesibilidad para jóvenes adultos.</p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card reveal-up" data-category="branding" style="--delay: 0.2s">
+                    <div class="card-thumbnail" style="--gradient: linear-gradient(135deg, #84CC16 0%, #06B6D4 100%)">
+                        <div class="card-mockup">
+                            <div class="mockup-brand">
+                                <div class="mockup-logo-circle"></div>
+                                <div class="mockup-brand-lines">
+                                    <div class="mockup-brand-line"></div>
+                                    <div class="mockup-brand-line short"></div>
+                                </div>
+                                <div class="mockup-brand-cards">
+                                    <div class="mockup-bcard"></div>
+                                    <div class="mockup-bcard tilted"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-overlay">
+                            <a href="#case-study" class="card-cta">
+                                <span>Ver caso de estudio</span>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Branding</span>
+                        <h3 class="card-title">Verdant — Eco Branding</h3>
+                        <p class="card-desc">Identidad visual completa para marca de productos sostenibles y ecológicos.</p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card reveal-up" data-category="web" style="--delay: 0.3s">
+                    <div class="card-thumbnail" style="--gradient: linear-gradient(135deg, #EC4899 0%, #7C3AED 100%)">
+                        <div class="card-mockup">
+                            <div class="mockup-browser">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                                <div class="browser-content">
+                                    <div class="browser-hero-block"></div>
+                                    <div class="browser-grid">
+                                        <div class="browser-card"></div>
+                                        <div class="browser-card"></div>
+                                        <div class="browser-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-overlay">
+                            <a href="#case-study" class="card-cta">
+                                <span>Ver caso de estudio</span>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Diseño Web</span>
+                        <h3 class="card-title">Lumière — E-Commerce</h3>
+                        <p class="card-desc">Tienda en línea de moda con experiencia de compra inmersiva y diseño editorial.</p>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card reveal-up" data-category="motion" style="--delay: 0.1s">
+                    <div class="card-thumbnail" style="--gradient: linear-gradient(135deg, #F59E0B 0%, #EC4899 100%)">
+                        <div class="card-mockup">
+                            <div class="mockup-motion">
+                                <div class="motion-shape motion-shape--1"></div>
+                                <div class="motion-shape motion-shape--2"></div>
+                                <div class="motion-shape motion-shape--3"></div>
+                                <div class="motion-play"><i class="ph-fill ph-play"></i></div>
+                            </div>
+                        </div>
+                        <div class="card-overlay">
+                            <a href="#case-study" class="card-cta">
+                                <span>Ver caso de estudio</span>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Motion</span>
+                        <h3 class="card-title">Pulse — Motion Reel</h3>
+                        <p class="card-desc">Reel de animación con gráficos en movimiento para marca de tecnología creativa.</p>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card reveal-up" data-category="uxui" style="--delay: 0.2s">
+                    <div class="card-thumbnail" style="--gradient: linear-gradient(135deg, #06B6D4 0%, #3B82F6 100%)">
+                        <div class="card-mockup">
+                            <div class="mockup-phone">
+                                <div class="mockup-screen">
+                                    <div class="mockup-header" style="background: #06B6D4;"></div>
+                                    <div class="mockup-map-block"></div>
+                                    <div class="mockup-bottom-bar">
+                                        <div class="mockup-tab"></div>
+                                        <div class="mockup-tab active-tab"></div>
+                                        <div class="mockup-tab"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-overlay">
+                            <a href="#case-study" class="card-cta">
+                                <span>Ver caso de estudio</span>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">UX/UI Design</span>
+                        <h3 class="card-title">PetTrack — App Mascotas</h3>
+                        <p class="card-desc">Aplicación para seguimiento de salud y bienestar de mascotas con GPS integrado.</p>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card reveal-up" data-category="branding" style="--delay: 0.3s">
+                    <div class="card-thumbnail" style="--gradient: linear-gradient(135deg, #7C3AED 0%, #EC4899 50%, #F59E0B 100%)">
+                        <div class="card-mockup">
+                            <div class="mockup-brand">
+                                <div class="mockup-logo-circle" style="border-color: rgba(255,255,255,0.3)"></div>
+                                <div class="mockup-brand-lines">
+                                    <div class="mockup-brand-line"></div>
+                                    <div class="mockup-brand-line short"></div>
+                                </div>
+                                <div class="mockup-stationery">
+                                    <div class="mockup-envelope"></div>
+                                    <div class="mockup-letterhead"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-overlay">
+                            <a href="#case-study" class="card-cta">
+                                <span>Ver caso de estudio</span>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <span class="card-category">Branding</span>
+                        <h3 class="card-title">Kaleidoscope — Estudio Creativo</h3>
+                        <p class="card-desc">Identidad de marca vibrante para estudio de diseño y producción audiovisual.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CASE STUDY ═══════════════ -->
+    <section class="section case-study" id="case-study">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="label-line"></span>
+                <span>Caso de Estudio</span>
+            </div>
+
+            <div class="case-hero reveal-up">
+                <div class="case-hero-visual" style="--gradient: linear-gradient(135deg, #7C3AED 0%, #06B6D4 100%)">
+                    <div class="case-mockup-large">
+                        <div class="mockup-phone large">
+                            <div class="mockup-screen">
+                                <div class="mockup-header" style="background: #7C3AED;"></div>
+                                <div class="mockup-card-row">
+                                    <div class="mockup-mini-card"></div>
+                                    <div class="mockup-mini-card"></div>
+                                </div>
+                                <div class="mockup-list">
+                                    <div class="mockup-list-item"></div>
+                                    <div class="mockup-list-item"></div>
+                                    <div class="mockup-list-item"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="case-hero-info">
+                    <span class="card-category">UX/UI Design · 2025</span>
+                    <h2 class="case-title">NovaPay — Redefiniendo la banca digital</h2>
+                    <p class="case-subtitle">Diseño completo de una aplicación fintech que simplifica las finanzas personales para la generación Z.</p>
+                    <div class="case-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Rol</span>
+                            <span class="meta-value">UX/UI Designer</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Duración</span>
+                            <span class="meta-value">8 semanas</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Herramientas</span>
+                            <span class="meta-value">Figma, Principle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-process">
+                <div class="process-step reveal-up">
+                    <div class="process-number">01</div>
+                    <div class="process-content">
+                        <h3>Investigación</h3>
+                        <p>Realicé entrevistas con 15 usuarios entre 18-25 años para entender sus frustraciones con apps bancarias existentes. Descubrí que el 78% consideraba las interfaces actuales confusas y poco intuitivas.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal-up">
+                    <div class="process-number">02</div>
+                    <div class="process-content">
+                        <h3>Ideación & Wireframes</h3>
+                        <p>Creé flujos de usuario simplificados, eliminando pasos innecesarios. Los wireframes de baja fidelidad se probaron con 8 usuarios, iterando 3 veces antes de pasar al diseño visual.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal-up">
+                    <div class="process-number">03</div>
+                    <div class="process-content">
+                        <h3>Diseño Visual & Prototipo</h3>
+                        <p>Desarrollé un sistema de diseño con componentes reutilizables, micro-animaciones y una paleta que transmite confianza y modernidad. El prototipo interactivo se construyó en Figma con transiciones fluidas.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal-up">
+                    <div class="process-number">04</div>
+                    <div class="process-content">
+                        <h3>Resultados</h3>
+                        <p>Las pruebas de usabilidad mostraron una reducción del 45% en tiempo de completar tareas clave. El proyecto recibió reconocimiento en la muestra semestral de la universidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SERVICES ═══════════════ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="label-line"></span>
+                <span>03 — Servicios</span>
+            </div>
+            <h2 class="section-title reveal-up">Lo que puedo hacer <em>por ti</em></h2>
+
+            <div class="services-grid">
+                <div class="service-card reveal-up" style="--delay: 0.1s; --accent: #7C3AED">
+                    <div class="service-icon">
+                        <i class="ph ph-devices"></i>
+                    </div>
+                    <h3 class="service-title">Diseño UX/UI</h3>
+                    <p class="service-desc">Interfaces intuitivas y atractivas centradas en el usuario. Desde la investigación hasta el prototipo interactivo.</p>
+                    <ul class="service-list">
+                        <li>Investigación de usuario</li>
+                        <li>Wireframing & prototipado</li>
+                        <li>Sistemas de diseño</li>
+                        <li>Testing de usabilidad</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal-up" style="--delay: 0.2s; --accent: #06B6D4">
+                    <div class="service-icon">
+                        <i class="ph ph-paint-brush"></i>
+                    </div>
+                    <h3 class="service-title">Branding & Identidad</h3>
+                    <p class="service-desc">Identidades visuales memorables que comunican la esencia de tu marca de forma coherente.</p>
+                    <ul class="service-list">
+                        <li>Diseño de logotipo</li>
+                        <li>Manual de marca</li>
+                        <li>Papelería corporativa</li>
+                        <li>Social media kit</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal-up" style="--delay: 0.3s; --accent: #84CC16">
+                    <div class="service-icon">
+                        <i class="ph ph-globe"></i>
+                    </div>
+                    <h3 class="service-title">Diseño Web</h3>
+                    <p class="service-desc">Sitios web modernos y responsivos que reflejan la personalidad de tu marca y convierten visitantes en clientes.</p>
+                    <ul class="service-list">
+                        <li>Landing pages</li>
+                        <li>Sitios corporativos</li>
+                        <li>E-commerce</li>
+                        <li>Diseño responsivo</li>
+                    </ul>
+                </div>
+
+                <div class="service-card reveal-up" style="--delay: 0.4s; --accent: #F59E0B">
+                    <div class="service-icon">
+                        <i class="ph ph-video-camera"></i>
+                    </div>
+                    <h3 class="service-title">Motion & Video</h3>
+                    <p class="service-desc">Animaciones y contenido audiovisual que dan vida a tus ideas y capturan la atención de tu audiencia.</p>
+                    <ul class="service-list">
+                        <li>Motion graphics</li>
+                        <li>Edición de video</li>
+                        <li>Animación de UI</li>
+                        <li>Contenido para redes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="label-line"></span>
+                <span>04 — Testimonios</span>
+            </div>
+            <h2 class="section-title reveal-up">Lo que dicen de mi <em>trabajo</em></h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up" style="--delay: 0.1s">
+                    <div class="testimonial-quote">
+                        <i class="ph-fill ph-quotes"></i>
+                    </div>
+                    <p class="testimonial-text">"Ximena tiene un ojo excepcional para el detalle. Transformó nuestra visión en una identidad visual que superó todas nuestras expectativas. Su proceso es organizado y creativo a la vez."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="--hue: 270">MC</div>
+                        <div class="author-info">
+                            <span class="author-name">María Castellanos</span>
+                            <span class="author-role">CEO, Verdant Studio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up" style="--delay: 0.2s">
+                    <div class="testimonial-quote">
+                        <i class="ph-fill ph-quotes"></i>
+                    </div>
+                    <p class="testimonial-text">"Trabajar con Ximena fue una experiencia increíble. Entendió perfectamente lo que necesitábamos y entregó un diseño de app que nuestros usuarios aman. Altamente recomendada."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="--hue: 190">DR</div>
+                        <div class="author-info">
+                            <span class="author-name">Daniel Restrepo</span>
+                            <span class="author-role">Product Manager, NovaPay</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal-up" style="--delay: 0.3s">
+                    <div class="testimonial-quote">
+                        <i class="ph-fill ph-quotes"></i>
+                    </div>
+                    <p class="testimonial-text">"La capacidad de Ximena para combinar estética con funcionalidad es impresionante. Nuestro sitio web no solo se ve espectacular, sino que las conversiones aumentaron un 35%."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="--hue: 80">LP</div>
+                        <div class="author-info">
+                            <span class="author-name">Laura Peñaloza</span>
+                            <span class="author-role">Directora, Lumière Fashion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-label reveal-up">
+                <span class="label-line"></span>
+                <span>05 — Contacto</span>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal-up">
+                    <h2 class="contact-title">¿Tienes un proyecto <em>en mente</em>?</h2>
+                    <p class="contact-text">Me encantaría escuchar sobre tu idea. Escríbeme y juntos crearemos algo extraordinario.</p>
+
+                    <div class="contact-details">
+                        <a href="mailto:hola@ximenabuendia.com" class="contact-link">
+                            <i class="ph ph-envelope-simple"></i>
+                            <span>hola@ximenabuendia.com</span>
+                        </a>
+                        <a href="tel:+573001234567" class="contact-link">
+                            <i class="ph ph-phone"></i>
+                            <span>+57 300 123 4567</span>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Behance">
+                            <i class="ph ph-behance-logo"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Dribbble">
+                            <i class="ph ph-dribbble-logo"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="ph ph-instagram-logo"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="ph ph-linkedin-logo"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal-up" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Nombre</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Tu nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project" class="form-label">Tipo de proyecto</label>
+                        <select id="project" name="project" class="form-input form-select">
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="uxui">Diseño UX/UI</option>
+                            <option value="branding">Branding & Identidad</option>
+                            <option value="web">Diseño Web</option>
+                            <option value="motion">Motion & Video</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Mensaje</label>
+                        <textarea id="message" name="message" class="form-input form-textarea" placeholder="Cuéntame sobre tu proyecto..." rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                        <span>Enviar mensaje</span>
+                        <i class="ph ph-paper-plane-tilt"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-x">X</span><span class="logo-dot">.</span><span class="logo-text">buendía</span>
+                    </a>
+                    <p class="footer-tagline">Diseño digital con propósito & personalidad.</p>
+                </div>
+                <div class="footer-nav">
+                    <a href="#about">Sobre mí</a>
+                    <a href="#portfolio">Portafolio</a>
+                    <a href="#services">Servicios</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Ximena Buendía. Todos los derechos reservados.</p>
+                <p>Diseñado con <span class="footer-heart">♥</span> y mucho café.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
